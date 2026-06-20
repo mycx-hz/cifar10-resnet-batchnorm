@@ -1,0 +1,14 @@
+# large artifacts (host these on a netdisk, not GitHub)
+data/*.npz
+checkpoints/*.pth
+
+# python caches / runtime
+__pycache__/
+*.pyc
+*.log
+reports_task1/
+**/reports/runs/
+**/reports/runs_quick/
+runs/
+runs_quick/
+sample.png
